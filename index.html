@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07140d">
+  <meta name="description" content="MOKEL SMP — Minecraft Community">
+  <title>MOKEL SMP | Minecraft Community</title>
+  <link rel="icon" href="assets/mokel-logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="loader-orb"></div>
+    <img src="assets/mokel-logo.png" alt="MOKEL SMP" class="loader-logo">
+    <div class="loader-name">MOKEL <span>SMP</span></div>
+    <div class="loader-caption">PREPARING YOUR WORLD</div>
+    <div class="load-track"><i></i></div>
+    <div class="load-percent" id="loadPercent">LOADING 0%</div>
+  </div>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="aurora aurora-a"></div><div class="aurora aurora-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="MOKEL SMP home">
+      <img src="assets/mokel-logo.png" alt="Logo MOKEL SMP">
+      <span>MOKEL <b>SMP</b></span>
+    </a>
+    <nav class="nav">
+      <a href="#home">Home</a><a href="#community">Community</a><a href="#join">Join Us</a>
+    </nav>
+    <div class="top-actions">
+      <button id="soundToggle" class="icon-btn" aria-label="Toggle sound" title="Sound">♫ <span>OFF</span></button>
+      <a class="btn btn-small" href="https://discord.gg/MGYJ39nzQ" target="_blank" rel="noopener">Join Community <span>↗</span></a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> MINECRAFT COMMUNITY • EST. SMP</div>
+        <h1>YOUR WORLD.<br><span>YOUR STORY.</span></h1>
+        <p class="hero-desc">Satu komunitas. Satu dunia. Petualangan tanpa batas.<br>Temukan teman baru dan tulis cerita Minecraft-mu bersama MOKEL SMP.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://discord.gg/MGYJ39nzQ" target="_blank" rel="noopener">Gabung Sekarang <span>↗</span></a>
+          <a class="btn btn-ghost" href="#community">Jelajahi Komunitas <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span class="pulse-dot"></span> COMMUNITY OPEN <span class="meta-divider">/</span> SURVIVAL • FRIENDSHIP • ADVENTURE</div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-logo-wrap"><div class="logo-glow"></div><img class="hero-logo" src="assets/mokel-logo.png" alt="Logo resmi MOKEL SMP"></div>
+        <div class="float-tag tag-top"><span>✦</span> MOKEL SMP <small>COMMUNITY</small></div>
+        <div class="float-tag tag-bottom"><span class="pulse-dot"></span> YOUR ADVENTURE STARTS HERE</div>
+        <div class="hero-spark spark-one">✦</div><div class="hero-spark spark-two">✧</div>
+      </div>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section id="community" class="section-wrap community">
+      <div class="section-heading">
+        <div class="eyebrow"><i></i> THE MOKEL EXPERIENCE</div>
+        <h2>BUKAN CUMA <span>SERVER.</span><br>INI RUMAH KITA.</h2>
+        <p>Bangun, bertahan, dan ciptakan momen bersama komunitas yang terus berkembang.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">▦</div><div class="feature-index">01 / SURVIVAL</div><h3>Build Your Legacy</h3><p>Mulai dari nol, bangun sesuatu yang berarti, dan tinggalkan jejakmu di dunia MOKEL.</p><span class="card-glow"></span></article>
+        <article class="feature-card"><div class="feature-icon">⌘</div><div class="feature-index">02 / COMMUNITY</div><h3>Find Your People</h3><p>Temukan teman mabar, buat tim, dan jadikan setiap petualangan lebih seru.</p><span class="card-glow"></span></article>
+        <article class="feature-card"><div class="feature-icon">✧</div><div class="feature-index">03 / ADVENTURE</div><h3>Make It Legendary</h3><p>Jelajahi dunia, hadapi tantangan, dan ciptakan cerita yang bakal diingat.</p><span class="card-glow"></span></article>
+      </div>
+    </section>
+
+    <section id="join" class="join-section section-wrap">
+      <div class="join-panel">
+        <div class="join-copy"><div class="eyebrow"><i></i> YOUR NEXT CHAPTER</div><h2>READY TO<br><span>JOIN THE WORLD?</span></h2><p>Pilih jalur pendaftaran yang paling nyaman. Hubungi admin melalui Discord atau WhatsApp untuk bergabung ke MOKEL SMP.</p><div class="join-options"><a class="btn" href="https://discord.gg/MGYJ39nzQ" target="_blank" rel="noopener">Daftar lewat Discord <span>↗</span></a><a class="btn btn-ghost" href="https://wa.me/62895635929290" target="_blank" rel="noopener">Daftar lewat WhatsApp <span>↗</span></a></div></div>
+        <div class="join-mark"><img src="assets/mokel-logo.png" alt="MOKEL SMP"><div class="join-ring"></div></div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><img src="assets/mokel-logo.png" alt=""><span>MOKEL <b>SMP</b></span></a><p>Made for the MOKEL community. Minecraft is a trademark of Mojang Studios.</p><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
